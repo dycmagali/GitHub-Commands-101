@@ -1,5 +1,6 @@
 # Collaborative-GitHub-Workflow-
-Git Best Practices
-1. Commits and Commit Messages
-2. Branching
-3. Collaboration and Workflow
+
+Helpful Learning Resources
+  1. GitHub Learn (https://learn.github.com/)
+  2. Programming with Mosh (https://www.youtube.com/@programmingwithmosh)
+  3. GitHub Guides (https://github.com/git-guides)
